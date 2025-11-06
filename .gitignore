@@ -1,0 +1,17 @@
+# Folder Versi Aplikasi
+1.version/
+
+# Folder hasil download
+pdf_downloads/
+Upload_Batches/
+
+# File log dan state
+crawler_state.json
+crawler_state_backup.json
+downloaded_pdfs_log.json
+upload_history.json
+
+# Cache / temporary
+*.part
+__pycache__/
+*.pyc
